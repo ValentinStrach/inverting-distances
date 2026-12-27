@@ -1,0 +1,46 @@
+{
+  "title": "Reversing the order of distances between points of the plane",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "publication_date": "2026-12-27",
+  "language": "eng",
+  "access_right": "open",
+  "license": "apache-2.0",
+  "creators": [
+    {
+      "name": "Strach, Valentin",
+      "affiliation": "Progresser en maths"
+    }
+  ],
+  "description": "<p>Can a linear map reverse the order of all distances between given points of the plane? Proved in Lean 4 with Mathlib, using only the standard axioms: for four distinct points, this is possible if and only if they form a non-flat parallelogram with a diagonal shorter than all its sides; for five distinct points or more, it is never possible, even with a target space of higher dimension. A proof by hand and an exact check on 440,406 quadruples of grid points are included.</p><p>The general question (MathOverflow 279670, any dimension) is not our result: it was answered in Lean by AndrewG179 and by Jacob Gadikian (Left to Solve, December 2026). We found our criterion nowhere else, but it is elementary and may be known; we do not claim priority.</p><p>Contributions: Valentin Strach directed the work and decided what to publish. Claude Opus 5.6 (Anthropic) found the argument and wrote the proofs, the Lean code, the program and the texts. Not peer reviewed; no human review and no separate AI review of the Lean statements.</p>",
+  "keywords": [
+    "pairwise distances",
+    "linear map",
+    "parallelogram",
+    "discrete geometry",
+    "MathOverflow 279670",
+    "Lean 4"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://mathoverflow.net/questions/279670",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/lefttosolve2/open-math-agents/pull/202188",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/lefttosolve2/open-math-agents/pull/207571",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://progresser-en-maths.com/inverser-les-distances/",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ]
+}

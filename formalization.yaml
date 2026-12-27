@@ -1,0 +1,88 @@
+version: "v0.4"
+project:
+  name: "Reversing the order of distances between points of the plane"
+  description: >-
+    Can a linear map reverse the order of all distances between given points of the plane? For four distinct
+    points, exactly when they form a non-flat parallelogram with a diagonal shorter than its sides. For five
+    distinct points, never, whatever the target space.
+  authors: ["Valentin Strach"]
+  responsible_maintainers: ["Valentin Strach"]
+  license: "Apache-2.0"
+
+classification:
+  arxiv: ["math.MG"]
+  msc2020: ["51M04", "51K05"]
+
+sources:
+  - title: "Reversing the order of distances between points of the plane"
+    type: original-proof
+    relationship: other
+    location: "note/note.md in this repository"
+    note: >-
+      Theorems 1 and 2 of the note are formalised here. We found them nowhere else, but they are elementary
+      and may be known; priority is not claimed.
+  - title: "MathOverflow question 279670"
+    id: "https://mathoverflow.net/questions/279670"
+    type: web discussion
+    relationship: background
+    note: "The general question, in any dimension, which started this work."
+    author_endorsement: not-contacted
+  - title: "On prescribing total preorders and linear orders to pairwise distances of points in Euclidean space"
+    id: "https://arxiv.org/abs/2111.08895"
+    authors: ["Víctor Hugo Almendra-Hernández", "Leonardo Martínez-Sandoval"]
+    type: article
+    relationship: background
+    note: "A neighbouring question: which orders of the distances can be realised in a given dimension."
+    author_endorsement: not-contacted
+
+related_formalizations:
+  - id: "https://github.com/lefttosolve2/open-math-agents/pull/202188"
+    relationship: independent
+    note: "AndrewG179: Lean answer to the general question in dimension N. Not ours and not used here."
+  - id: "https://github.com/lefttosolve2/open-math-agents/pull/207571"
+    relationship: independent
+    note: "Jacob Gadikian: another Lean answer to the general question. Not ours and not used here."
+
+status:
+  scope: >-
+    The exact criterion for four distinct points of the plane and the impossibility for five. Not formalised:
+    the remarks of section 4 of the note.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+
+automation:
+  methods:
+    - method: agent
+      models: ["Claude Opus 5.6"]
+      framework: "Claude Code"
+      tool_setup: >-
+        The agent found the argument, wrote the informal proofs, the program, the Lean statements and
+        proofs, and the documentation.
+      prompting_notes: >-
+        The maintainer directed the work and decided what to publish.
+
+fidelity:
+  divergences: >-
+    The plane is any real inner product space of dimension 2. In `five` the target is any real inner product
+    space; in `characterization` it is the plane itself. "Five points or more" is stated for exactly five, the
+    general case follows by taking five of them.
+
+review:
+  status: unchecked
+  reviewers: []
+  notes: >-
+    No human review, and no review of the formal statements by a separate AI system. Only the model that wrote
+    the proofs has reread them.
+
+alignment:
+  namespace: InvertingDistances
+  statements:
+    - source: "Note, Theorem 1"
+      lean: InvertingDistances.characterization
+      module: Solution
+      status: proved
+    - source: "Note, Theorem 2"
+      lean: InvertingDistances.five
+      module: Solution
+      status: proved
