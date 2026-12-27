@@ -32,3 +32,7 @@ Lean 4.36.0, Mathlib v4.36.0. Axioms: propext, Classical.choice, Quot.sound (`la
 Valentin Strach directed the work and decided what to publish. Claude Opus 5.6 (Anthropic) found the argument and wrote the proofs, the program, the Lean code and the texts.
 
 An article in French, with an interactive figure: [progresser-en-maths.com](https://progresser-en-maths.com/inverser-les-distances/). Licence: Apache 2.0.
+
+Archive, all versions: https://doi.org/10.5281/zenodo.25692321 (version 1.0.0: https://doi.org/10.5281/zenodo.25692322).
+
+Preprint: V. Strach, [alphaXiv 2612.reversing-distances](https://www.alphaxiv.org/abs/2612.reversing-distances), [doi.org/10.83249/jye6-dm82](https://doi.org/10.83249/jye6-dm82). It has not been peer reviewed.

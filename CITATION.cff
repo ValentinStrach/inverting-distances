@@ -9,6 +9,7 @@ authors:
 date-released: 2026-12-27
 version: 1.0.0
 license: Apache-2.0
+doi: 10.5281/zenodo.25692321
 repository-code: "https://github.com/ValentinStrach/inverting-distances"
 url: "https://progresser-en-maths.com/inverser-les-distances/"
 abstract: >-
