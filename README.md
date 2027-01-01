@@ -12,7 +12,7 @@ Not peer reviewed. No external human review, and no review of the Lean statement
 | Five points: never | proof, Lean `five` | same |
 | Exact comparison on 440,406 quadruples of grid points | computation | `code/check.py` |
 
-**Not ours:** the general question, [MathOverflow 279670](https://mathoverflow.net/questions/279670), was answered in Lean by AndrewG179 ([pull request 202188](https://github.com/lefttosolve2/open-math-agents/pull/202188)) and by Jacob Gadikian ([pull request 207571](https://github.com/lefttosolve2/open-math-agents/pull/207571)) on Left to Solve: in dimension N the limit is N + 1 points in general position. Their results are neither used nor reproved here.
+**Not ours:** the general question, [MathOverflow 279670](https://mathoverflow.net/questions/279670), was answered in Lean by AndrewG179 ([pull request 202188](https://github.com/lefttosolve2/open-math-agents/pull/202188)) and by Jacob Gadikian ([pull request 207571](https://github.com/lefttosolve2/open-math-agents/pull/207571)) on Left to Solve: in dimension N, every affinely independent configuration of at most N + 1 points can be reversed, and there are open sets of larger configurations for which this is impossible. Their results are neither used nor reproved here.
 
 ## Build
 
