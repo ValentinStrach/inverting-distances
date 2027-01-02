@@ -4,6 +4,8 @@ Draw a few points on a rubber sheet and stretch it. Can the farthest points beco
 
 **Theorem.** Four distinct points of the plane can have all their distances reversed by a linear map if and only if they are the vertices of a non-flat parallelogram with a diagonal shorter than all its sides. For five distinct points or more, it is never possible, even with a target space of higher dimension.
 
+The Lean theorems are registered with Palomar ([PALOMAR-2027-01-01-000265](https://palomar-registry.org/entry?id=PALOMAR-2027-01-01-000265&version=1), commit 40c030c); this is a mechanical check, not a human review.
+
 Not peer reviewed. No external human review, and no review of the Lean statements by a separate AI system so far. We found this theorem nowhere else, but it is elementary and may be known; we do not claim priority.
 
 | Result | Support | Where |

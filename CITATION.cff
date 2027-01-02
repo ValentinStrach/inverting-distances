@@ -12,6 +12,10 @@ license: Apache-2.0
 doi: 10.5281/zenodo.25692321
 repository-code: "https://github.com/ValentinStrach/inverting-distances"
 url: "https://progresser-en-maths.com/inverser-les-distances/"
+identifiers:
+  - type: other
+    value: PALOMAR-2027-01-01-000265
+    description: "Palomar registration of the Lean theorems (commit 40c030c)"
 abstract: >-
   Lean 4 proof that a linear map can reverse the order of all distances between four distinct points of the plane
   if and only if they form a non-flat parallelogram with a diagonal shorter than its sides, and never for five
